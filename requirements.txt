@@ -1,0 +1,7 @@
+numpy
+torch
+torchvision
+open3d
+pandas
+cv2
+matplotlib
